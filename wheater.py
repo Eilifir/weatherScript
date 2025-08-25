@@ -1,4 +1,5 @@
-#Code by: Federico Viel aka Eilifir
+#Code by: Eilifir
+#feel free to grab if anything is useful to ya
 #------------pip installation-----------------
 #!pip install openmeteo-requests
 #!pip install geopy
