@@ -27,6 +27,7 @@ utc_dt = datetime.fromtimestamp(current.Time(), tz=timezone.utc)
 local_dt = utc_dt.astimezone(local_tz)
 responses = om.weather_api("https://api.open-meteo.com/v1/forecast", params=params)
 response = responses[0]
+#-----------------------------Print on console---------------------------
 print(f"Coordinates {response.Latitude()}°N {response.Longitude()}°E")
 print(f"Elevation {response.Elevation()} m asl")
 print(f"Timezone {response.Timezone()} {response.TimezoneAbbreviation()}")
